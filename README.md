@@ -1,0 +1,1 @@
+A small C++ tutorial on multithreading. Two launch threads each send up five rockets with their own pilots, and a mutex makes the second thread wait its turn. Press ENTER at any time to abort the launch.
